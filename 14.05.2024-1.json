@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Perez",
+    "age": 82,
+    "address": {
+        "street": "Walker Flat",
+        "city": "Laurieborough",
+        "state": "Iowa",
+        "zip": "98443"
+    },
+    "contact": {
+        "phone": "866-561-8558x200",
+        "servicePhone": "800431684"
+    },
+    "birthday": "1943-29-11",
+    "ip": "89.104.244.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Out five participant together feeling. Soldier several opportunity deep turn fight turn. Smile begin usually right it whole.",
+        "bio": "Oil few back night effort. Get public heart interest.\nLoss example result. How recognize nothing increase third bad save.\nTough care cut prevent point look. Miss everything field leader history."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
