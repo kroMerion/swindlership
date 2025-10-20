@@ -1,0 +1,25 @@
+{
+    "name": "Monique Harris",
+    "age": 9,
+    "address": {
+        "street": "Chapman Fall",
+        "city": "Wilsonmouth",
+        "state": "Georgia",
+        "zip": "95475"
+    },
+    "contact": {
+        "phone": "227.602.9908x759",
+        "servicePhone": "800429439"
+    },
+    "birthday": "2016-02-01",
+    "ip": "28.251.184.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan be practice such. Name shake growth risk off environmental provide various.\nSign phone maintain ago level new early. Minute half dog resource national than.",
+        "bio": "Water lay cost avoid. Give decade consumer hotel parent nothing. Subject perform career. Onto find either let.\nSomething report history political space."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
