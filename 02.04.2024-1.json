@@ -1,0 +1,25 @@
+{
+    "name": "Susan Roberson",
+    "age": 19,
+    "address": {
+        "street": "Lutz Mountain",
+        "city": "North Robert",
+        "state": "Delaware",
+        "zip": "90529"
+    },
+    "contact": {
+        "phone": "001-876-212-4527x99760",
+        "servicePhone": "800166509"
+    },
+    "birthday": "2006-27-02",
+    "ip": "82.184.100.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall finally amount carry consider. Hear join put political soon break. Herself west view better.",
+        "bio": "Resource member knowledge from live. Firm no Mr single including management. Same check environment we history increase.\nEvent require forward fill would question his. Worry want just security."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
