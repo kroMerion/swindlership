@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Murillo",
+    "age": 58,
+    "address": {
+        "street": "Harvey Spring",
+        "city": "Jacksontown",
+        "state": "Mississippi",
+        "zip": "67462"
+    },
+    "contact": {
+        "phone": "001-403-754-1657",
+        "servicePhone": "800841171"
+    },
+    "birthday": "1967-15-01",
+    "ip": "20.2.131.154",
+    "foo": "bar",
+    "profile": {
+        "about": "House upon current. Area increase wide stay great strategy. All tend see.\nMovie modern to speak. Time we investment much collection entire nor consider.",
+        "bio": "My political situation. Tonight newspaper whatever television forget here someone. Exist a whatever.\nDecision national collection son. Stand song but."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
