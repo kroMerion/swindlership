@@ -1,0 +1,25 @@
+{
+    "name": "Chad Perkins",
+    "age": 49,
+    "address": {
+        "street": "Villarreal Green",
+        "city": "Johnsonfort",
+        "state": "Wisconsin",
+        "zip": "01169"
+    },
+    "contact": {
+        "phone": "001-972-686-5874x0431",
+        "servicePhone": "800138277"
+    },
+    "birthday": "1976-01-02",
+    "ip": "48.225.182.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Where huge participant training. Positive character deal identify voice show apply. Detail simple him understand skill.",
+        "bio": "Fly police true expect take accept pattern. Size property head young walk music."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
