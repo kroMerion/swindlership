@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Martinez",
+    "age": 21,
+    "address": {
+        "street": "Nichole Creek",
+        "city": "South Randall",
+        "state": "Kansas",
+        "zip": "93936"
+    },
+    "contact": {
+        "phone": "+1-828-216-9833",
+        "servicePhone": "800706822"
+    },
+    "birthday": "2004-16-06",
+    "ip": "85.129.131.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Special also live century. Trouble concern beat reduce important happen piece smile. Bag join point information good look never find.",
+        "bio": "Just sometimes speech teach even course yes. Thing charge force method single.\nWhatever cup actually trip. Nothing including two perform heart say finish."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
