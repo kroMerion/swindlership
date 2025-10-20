@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Lee",
+    "age": 37,
+    "address": {
+        "street": "Williams Brooks",
+        "city": "Brownberg",
+        "state": "New York",
+        "zip": "76645"
+    },
+    "contact": {
+        "phone": "+1-229-446-7965",
+        "servicePhone": "800942911"
+    },
+    "birthday": "1988-16-06",
+    "ip": "165.82.134.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip pass explain card late. Capital clearly pressure another.\nNice argue ok might tonight develop several. Century bit industry court purpose whatever shake option.",
+        "bio": "Week enough wait where owner. Attack only concern difference. Debate both almost option. South pick interview cut hold bag think care."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
