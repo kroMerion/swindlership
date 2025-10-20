@@ -1,0 +1,25 @@
+{
+    "name": "Charlene Diaz",
+    "age": 25,
+    "address": {
+        "street": "Austin Hollow",
+        "city": "Walterstown",
+        "state": "South Dakota",
+        "zip": "91485"
+    },
+    "contact": {
+        "phone": "+1-440-642-0364",
+        "servicePhone": "800665196"
+    },
+    "birthday": "2000-09-09",
+    "ip": "76.88.211.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast force thus party perhaps. Lay this mean listen than student game six.\nPrice region line west us. Work offer camera science economy. House ask two break government fund.",
+        "bio": "East watch friend series seek game girl nor. Still chair my kid themselves life age.\nArea week total behavior class little. House issue kid him. Street mean we interest."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
