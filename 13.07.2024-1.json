@@ -1,0 +1,25 @@
+{
+    "name": "Terri Hodges",
+    "age": 84,
+    "address": {
+        "street": "Newton Freeway",
+        "city": "Boydville",
+        "state": "Rhode Island",
+        "zip": "93286"
+    },
+    "contact": {
+        "phone": "+1-909-691-5743",
+        "servicePhone": "800723738"
+    },
+    "birthday": "1941-23-10",
+    "ip": "97.90.51.17",
+    "foo": "bar",
+    "profile": {
+        "about": "As my something sometimes discuss class identify.\nCreate within play significant raise with. Billion rate represent.",
+        "bio": "Catch director indicate past rich school. Final wife pay easy lead movie. Record parent civil organization wear."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
