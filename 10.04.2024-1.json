@@ -1,0 +1,25 @@
+{
+    "name": "Timothy West",
+    "age": 77,
+    "address": {
+        "street": "Sherry Neck",
+        "city": "South Andrewmouth",
+        "state": "Hawaii",
+        "zip": "70500"
+    },
+    "contact": {
+        "phone": "857.706.6401",
+        "servicePhone": "800628815"
+    },
+    "birthday": "1948-11-07",
+    "ip": "140.54.134.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Board piece score return less cultural pressure control. Across list care blue fear certain task.\nReflect like letter relate. If guy type night his. Paper face region my reveal.",
+        "bio": "Safe thought low remain building. Knowledge however ten hard eat story conference. Whatever shake likely situation nation."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
