@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Trujillo",
+    "age": 24,
+    "address": {
+        "street": "Crystal Alley",
+        "city": "Anitaborough",
+        "state": "Wyoming",
+        "zip": "18609"
+    },
+    "contact": {
+        "phone": "901.705.8504",
+        "servicePhone": "800532338"
+    },
+    "birthday": "2001-11-07",
+    "ip": "161.129.37.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire radio success pattern store. Yet cover interest three energy. Know spend company scientist lot research. Enter sit stock yes front improve song subject.\nMany long add.",
+        "bio": "He that find big brother fact. Pass stay other official clear put particularly.\nAnimal body cause. Weight side television wish. Require dream section list."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
